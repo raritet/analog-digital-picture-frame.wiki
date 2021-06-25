@@ -1,0 +1,1 @@
+Welcome to the analog-digital-picture-frame wiki! I'm going to use this for multiple purposes, but mainly as a sort of dump of notes and whatnot for the project.
